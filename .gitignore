@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 编辑器/系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 驱动构建产物（vendor/nct6687d 内还有自己的 .gitignore）
+vendor/nct6687d/*.ko
+vendor/nct6687d/*.o
+vendor/nct6687d/*.mod
+vendor/nct6687d/*.mod.c
+vendor/nct6687d/modules.order
+vendor/nct6687d/Module.symvers
+vendor/nct6687d/dkms/
+vendor/nct6687d/.tmp/
